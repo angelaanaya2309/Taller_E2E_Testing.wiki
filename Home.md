@@ -4,10 +4,13 @@
 ## 1. Cypress
 https://github.com/ramirovargas/Taller2_Cypress
 
+### Pantallazos y videos de ejecución 
+https://ramiro-vargassalas.gitbook.io/pruebas-automaticas/taller-2
+
 ## 2. Protractor
 https://github.com/angelaanaya2309/Taller_E2E_Testing/tree/master/Protractor
 
-### Pantallazo de ejecucion 
+### Pantallazo de ejecución 
 ![](https://github.com/angelaanaya2309/Taller_E2E_Testing/blob/master/capturas/Captura-localhost.PNG)
 
 ### Pantallazo de ejecucion en browser
@@ -20,6 +23,9 @@ https://drive.google.com/file/d/1L3b1XIB5xp2fqsAYekoYZ1z_N4QKNp8W/view?usp=shari
 ## 3. Puppeteer
 
 https://github.com/ramirovargas/Puppeter-Jest/tree/master
+
+### Pantallazos y videos de ejecución 
+https://ramiro-vargassalas.gitbook.io/pruebas-automaticas/taller-2
 
 ## 4. PlayWright
 
