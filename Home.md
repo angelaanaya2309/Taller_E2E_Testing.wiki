@@ -1,4 +1,4 @@
-#Welcome to the Taller_E2E_Testing wiki!
+# Taller_E2E_Testing wiki!
 
 
 ## 1. Cypress
@@ -6,6 +6,16 @@ https://github.com/ramirovargas/Taller2_Cypress
 
 ## 2. Protractor
 https://github.com/angelaanaya2309/Taller_E2E_Testing/tree/master/Protractor
+
+### Pantallazo de ejecucion 
+![](https://github.com/angelaanaya2309/Taller_E2E_Testing/blob/master/capturas/Captura-localhost.PNG)
+
+### Pantallazo de ejecucion en browser
+![](https://github.com/angelaanaya2309/Taller_E2E_Testing/blob/master/capturas/Captura-localhost2.PNG)
+
+### Video
+https://drive.google.com/file/d/1L3b1XIB5xp2fqsAYekoYZ1z_N4QKNp8W/view?usp=sharing
+
 
 ## 3. Puppeteer
 
