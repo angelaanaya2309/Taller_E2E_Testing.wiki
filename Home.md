@@ -2,13 +2,14 @@
 
 
 ## 1. Cypress
-
+https://github.com/ramirovargas/Taller2_Cypress
 
 ## 2. Protractor
 
 
 ## 3. Puppeteer
 
+https://github.com/ramirovargas/Puppeter-Jest/tree/master
 
 ## 4. PlayWright
 
@@ -21,7 +22,6 @@
 
 4. BrowserContexts están aislados, pueden crearse localmente o proporcionarse como un servicio.
 
-### Desventajas
 
 ## 5. Resumen
 
