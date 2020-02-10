@@ -5,7 +5,7 @@
 https://github.com/ramirovargas/Taller2_Cypress
 
 ## 2. Protractor
-
+https://github.com/angelaanaya2309/Taller_E2E_Testing/tree/master/Protractor
 
 ## 3. Puppeteer
 
