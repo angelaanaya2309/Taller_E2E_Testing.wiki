@@ -17,7 +17,7 @@ https://github.com/angelaanaya2309/Taller_E2E_Testing/tree/master/Protractor
 ![](https://github.com/angelaanaya2309/Taller_E2E_Testing/blob/master/capturas/Captura-localhost2.PNG)
 
 ### Video
-https://drive.google.com/open?id=1skyEX7JG5pCudoAqYucGDnhNwiRL9S8_
+https://drive.google.com/file/d/1skyEX7JG5pCudoAqYucGDnhNwiRL9S8_/view?usp=sharing
 
 ## 3. Puppeteer
 
