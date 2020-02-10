@@ -30,9 +30,9 @@ https://ramiro-vargassalas.gitbook.io/pruebas-automaticas/taller-2
 ## 4. PlayWright
 
 ### Ventajas
-1. Automatizar es una biblioteca de nodos para los navegadores Chromium , WebKit y Firefox con una sola API, en cambio Puppeteer es una biblioteca de nodos para controlar Chrome o Chromium.
+1. PlayWright es una biblioteca de nodos para los navegadores Chromium , WebKit y Firefox con una sola API, en cambio Puppeteer es una biblioteca de nodos para controlar Chrome o Chromium.
 
-2. La emulación de dispositivo / agente de usuario se configura de manera coherente en el nivel de BrowserContext para permitir escenarios de varias páginas,
+2. La emulación de dispositivo / agente de usuario se configura de manera coherente en el nivel de BrowserContext para permitir escenarios de varias páginas.
 
 3. Click espera para que el elemento esté disponible y visible por defecto.
 
