@@ -25,4 +25,4 @@ https://github.com/ramirovargas/Puppeter-Jest/tree/master
 
 ## 5. Resumen
 
-[]!https://github.com/angelaanaya2309/Taller_E2E_Testing/blob/master/capturas/Captura-resumen.PNG
+![]https://github.com/angelaanaya2309/Taller_E2E_Testing/blob/master/capturas/Captura-resumen.PNG
